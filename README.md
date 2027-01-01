@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Enrico 👋
 
-<!--
-**EnricoDorta/EnricoDorta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+From the province of Varese, Italy.
 
-Here are some ideas to get you started:
+## Now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Studying for an IT diploma (iScuola).
+Final exam: June 2027.
+Learning Java 21.
+Next: Oracle Certified Professional Java SE 21 Developer (1Z0-830).
+
+## Where I'm headed
+
+Backend Java, cloud, AI, and security.
+
+## What's here
+
+- [Java 21 exercises](https://github.com/EnricoDorta/Java-Core-Mastery): one exercise a week from what I study, indexed by topic.
+- [Python exercises](https://github.com/EnricoDorta/my-coding-journey-python): January 2026, basics to OOP. Archived.
+
+## Find me
+
+[@dorta_enrico](https://x.com/dorta_enrico) on X.
+Open to talking with people in tech.
